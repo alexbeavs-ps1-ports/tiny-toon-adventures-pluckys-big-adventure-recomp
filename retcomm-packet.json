@@ -1,0 +1,98 @@
+{
+  "format_version": 1,
+  "id": "tiny-toon-adventures-pluckys-big-adventure-psx",
+  "name": "Tiny Toon Adventures - Plucky's Big Adventure",
+  "kind": "recomp",
+  "platform": "psx",
+  "source_repo": "tiny-toon-adventures-pluckys-big-adventure-recomp",
+  "rom_identity": {
+    "crc32": [
+      "7ffc851a"
+    ],
+    "md5": [
+      "38e83ba49c0e8b4f813696c2f5c552e1"
+    ],
+    "sha1": [
+      "ada2a64bc0b78ecd38d395ce02bca5874520a9b0"
+    ],
+    "disc_serials": [
+      "SLUS-01393"
+    ],
+    "sizes": [
+      83484240
+    ],
+    "filenames": [
+      "Tiny Toon Adventures - Plucky's Big Adventure (USA).cue",
+      "Tiny Toon Adventures - Plucky's Big Adventure (USA) (Track 1).bin"
+    ],
+    "track_counts": [
+      2
+    ],
+    "disc_fps": [
+      "67f60a6a7710ba8ee889b8d0363ea9e8e21c23f3318e46ecbace0796a86116e4"
+    ],
+    "require_cue": true
+  },
+  "rom_extensions": [
+    ".cue",
+    ".bin",
+    ".chd"
+  ],
+  "bios_identity": {
+    "required": true,
+    "name": "SCPH1001.BIN",
+    "profile": "SCPH1001",
+    "crc32": [
+      "37157331"
+    ],
+    "md5": [
+      "924e392ed05558ffdb115408c263dccf"
+    ],
+    "sha1": [
+      "10155d8d6e6e832d6ea66db9bc098321fb5e8ebf"
+    ],
+    "sha256": [
+      "71af94d1e47a68c11e8fdb9f8368040601514a42a5a399cda48c7d3bff1e99d3"
+    ],
+    "sizes": [
+      524288
+    ],
+    "filenames": [
+      "SCPH1001.BIN"
+    ]
+  },
+  "release": {
+    "github": "alexbeavs-ps1-ports/tiny-toon-adventures-pluckys-big-adventure-recomp",
+    "allow_prerelease": false,
+    "asset_glob": {
+      "windows-x64": "tiny-toon-adventures-pluckys-big-adventure-*-windows-x64.zip",
+      "linux-x64": "tiny-toon-adventures-pluckys-big-adventure-*-linux-x64.zip",
+      "macos-arm64": "tiny-toon-adventures-pluckys-big-adventure-*-macos-arm64.zip",
+      "macos-x64": "tiny-toon-adventures-pluckys-big-adventure-*-macos-x64.zip"
+    }
+  },
+  "launch": {
+    "windows": "tiny_toon_adventures_pluckys_big_adventure.exe",
+    "linux": "tiny_toon_adventures_pluckys_big_adventure",
+    "macos": "tiny_toon_adventures_pluckys_big_adventure"
+  },
+  "build": {
+    "source": {
+      "github": "alexbeavs-ps1-ports/tiny-toon-adventures-pluckys-big-adventure-recomp",
+      "ref": ""
+    },
+    "toolchain": {
+      "id": "cmake-clang-v1",
+      "min_version": "1.0.14"
+    },
+    "generate": {
+      "engine": "psxrecomp",
+      "config": "game.toml"
+    },
+    "cmake": {
+      "build_dir": "build",
+      "target": "psx-runtime",
+      "config": "Release"
+    }
+  }
+}
